@@ -70,7 +70,7 @@ Tabs.Jump:Section({
 Tabs.Jump:Button({
     Title = "Free Playable Guard",
     IconAlign = "Left",
-    Icon = "refresh-cw",
+    Icon = "lock-keyhole-open",
     Callback = function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/ringtaa/castletpfast.github.io/refs/heads/main/FASTCASTLE.lua"))()
     end,
