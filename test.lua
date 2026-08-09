@@ -68,7 +68,7 @@ Tabs.Jump:Section({
 })
 
 Tabs.Jump:Button({
-    Title = "Auto Dodge (Hider)",
+    Title = "Free Playable Guard",
     IconAlign = "Left",
     Icon = "refresh-cw",
     Callback = function()
