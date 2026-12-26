@@ -70,7 +70,7 @@ Tabs.Jump:Section({
 Tabs.Jump:Button({
     Title = "Auto Mingle QTE",
     IconAlign = "Left",
-    Icon = "lock-keyhole-open",
+    Icon = "refresh-cw",
     Callback = function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/ringtaa/castletpfast.github.io/refs/heads/main/FASTCASTLE.lua"))()
     end,
@@ -80,7 +80,7 @@ Tabs.Jump:Button({
 Tabs.Jump:Button({
     Title = "Jump Rope Godmode",
     IconAlign = "Left",
-    Icon = "locate",
+    Icon = "shield",
     Callback = function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/ringtaa/castletpfast.github.io/refs/heads/main/FASTCASTLE.lua"))()
     end,
