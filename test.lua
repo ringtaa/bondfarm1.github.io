@@ -68,7 +68,7 @@ Tabs.Jump:Section({
 })
 
 Tabs.Jump:Button({
-    Title = "Free Playable Guard",
+    Title = "Auto Mingle QTE",
     IconAlign = "Left",
     Icon = "lock-keyhole-open",
     Callback = function()
@@ -78,7 +78,7 @@ Tabs.Jump:Button({
 
 
 Tabs.Jump:Button({
-    Title = "Rebel Auto Shoot",
+    Title = "Jump Rope Godmode",
     IconAlign = "Left",
     Icon = "locate",
     Callback = function()
